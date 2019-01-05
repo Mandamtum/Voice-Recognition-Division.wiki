@@ -3,6 +3,7 @@
 
 ## This is centered around the Mandamtum program, which is the main program of this Github Repository, as there are more programs to come. 
 
+In order to get started, I would recommend you to install this on windows.
 
 
 
